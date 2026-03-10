@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+nav {
+    background-color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-bottom: 2px solid #F4A166;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav .brand a {
+    color: #F4A166;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 50px;
+}
+
+nav .menu a {
+    font-size: 18px;
+    color: black;
+}
+
+nav .menu {
+    margin-right: 100px;
+    display: flex;
+    gap: 25px;
+}
+
+#home {
+    background-image: url(./assets/background.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh; 
+    margin-top: 80px; 
+}
+
+#home h1 {
+    font-size: 70px;
+    width: 50%;
+    color: white;
+}
+
+#home button {
+    margin-top: 10px;
+    border: none;
+    background-color: orange;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgb(0,0,0,0.5);
+}
+
+#home a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+#menu {
+    background-color: white;
+    text-align: center;
+}
+
+#menu h2 {
+    font-size: 40px;
+}
+
+.menu-item {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    margin-top: 150px;
+    gap: 80px;
+}
+
+.card {
+    background-color: #FEDBAF;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgb(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+
+.card h3 {
+    margin-top: 40px;
+    margin-bottom: 0;
+}
+
+.card p {
+    background-color: white;
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+    border: 2px solid #FF6A00;
+}
+
+footer {
+    background-color: grey;
+    padding: 10px;
+    color: white;
+    text-align: center;
+}
